@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "My Call \u2014 Nights out, on your terms",
+  "short_name": "My Call",
+  "description": "Plan a night out, track drinks, and reflect privately on your choices.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101b21",
+  "theme_color": "#111f24",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
